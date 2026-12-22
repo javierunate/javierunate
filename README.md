@@ -90,6 +90,41 @@ Six Android products across two Google Play accounts. Select a title to open its
 </tr>
 </table>
 
+## More apps on Google Play
+
+I also build focused strength-training apps for specific equipment and muscle groups. These five titles have reached **at least 1.75 million downloads combined**, included in the portfolio total above.
+
+<table>
+<tr><th colspan="2" align="left">App and publisher</th><th>Downloads</th></tr>
+<tr>
+<td align="center"><a href="https://play.google.com/store/apps/details?id=com.worldgymfitness.legworkoutslegexercise&hl=en"><img src="https://play-lh.googleusercontent.com/Buuua65KvwtTwizZGi_W0iUyu0sNTJ0DHWNiAmZq1sC4Ak7yDwf3TqBvPR6F5ylXiSpWyHUAH7CAkN7zQJaRTQ=w240-h480-rw" width="52" height="52" alt="Leg Workouts: Legs &amp; Glutes icon"></a></td>
+<td width="480"><a href="https://play.google.com/store/apps/details?id=com.worldgymfitness.legworkoutslegexercise&hl=en"><b>Leg Workouts: Legs &amp; Glutes</b></a><br><sub>World Gym Fitness JS</sub></td>
+<td align="center" width="180"><b>1M+</b></td>
+</tr>
+<tr>
+<td align="center"><a href="https://play.google.com/store/apps/details?id=com.gymfitness.resistancebandworkoutformenathome&hl=en"><img src="https://play-lh.googleusercontent.com/aWGba6VVW_MeyfuOBnB_NmwNWqP-ju6RvhX6lVF3osVaOYdYtgELvh4sQ1ufXAFQWDYWGCliI-ky1m_3cd1C=w240-h480-rw" width="52" height="52" alt="Resistance Band Workout by GFT icon"></a></td>
+<td width="480"><a href="https://play.google.com/store/apps/details?id=com.gymfitness.resistancebandworkoutformenathome&hl=en"><b>Resistance Band Workout by GFT</b></a><br><sub>Javier Leonardo Uñate Romero</sub></td>
+<td align="center" width="180"><b>500K+</b></td>
+</tr>
+<tr>
+<td align="center"><a href="https://play.google.com/store/apps/details?id=com.gymfitness.dumbbellhomeworkoutbarbellworkoutathome&hl=en"><img src="https://play-lh.googleusercontent.com/wL8V_bmrSNO-fmRlp-eyrlbjacYlZCyX_voenL_z9O16GwXsxmKY5EHmc8QR7_zBWUKZYzDyD9AM7XCFFOVCSz0=w240-h480-rw" width="52" height="52" alt="Dumbbell &amp; Barbell Workout icon"></a></td>
+<td width="480"><a href="https://play.google.com/store/apps/details?id=com.gymfitness.dumbbellhomeworkoutbarbellworkoutathome&hl=en"><b>Dumbbell &amp; Barbell Workout</b></a><br><sub>Javier Leonardo Uñate Romero</sub></td>
+<td align="center" width="180"><b>100K+</b></td>
+</tr>
+<tr>
+<td align="center"><a href="https://play.google.com/store/apps/details?id=com.shoulderworkoutbackworkout.dumbbellbarbellexercice&hl=en"><img src="https://play-lh.googleusercontent.com/fUjODM0X-JkDYPXk9axLJGDhnU9erQx1vbwsn8v5NFl2ne4cNjanzzTuyaMO87wYpE4wrSvq-MugYfB97Iyv=w240-h480-rw" width="52" height="52" alt="Shoulder Workout &amp; Back icon"></a></td>
+<td width="480"><a href="https://play.google.com/store/apps/details?id=com.shoulderworkoutbackworkout.dumbbellbarbellexercice&hl=en"><b>Shoulder Workout &amp; Back</b></a><br><sub>Javier Leonardo Uñate Romero</sub></td>
+<td align="center" width="180"><b>100K+</b></td>
+</tr>
+<tr>
+<td align="center"><a href="https://play.google.com/store/apps/details?id=resistancebandtrainingapp.resistancebandsworkout.resistancebandsexercises&hl=en"><img src="https://play-lh.googleusercontent.com/qzwWoG31u6oIhwnNvkFu6YpikemSBpRjRzpuGZZDDckS_3mQo2VlvhwLPsX0g8Oo5g7KtY58jLup4nXadX0_=w240-h480-rw" width="52" height="52" alt="Resistance Band Workout App icon"></a></td>
+<td width="480"><a href="https://play.google.com/store/apps/details?id=resistancebandtrainingapp.resistancebandsworkout.resistancebandsexercises&hl=en"><b>Resistance Band Workout App</b></a><br><sub>World Gym Fitness JS</sub></td>
+<td align="center" width="180"><b>50K+</b></td>
+</tr>
+</table>
+
+<sub>Download milestones shown on Google Play in December 2026. Select an app to see its current listing.</sub>
+
 ## More engineering work
 
 **Camera integration** · [Muscle Mass Calorie Tracker](https://play.google.com/store/apps/details?id=gymfitness.macrocalculator.caloriecounter&hl=en) uses CameraX and Gemini through Firebase AI to help identify food from photos.
