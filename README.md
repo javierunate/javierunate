@@ -1,4 +1,4 @@
-<img src="./android-portfolio.svg" alt="Javier Uñate — Senior Android Engineer and founder of Gym Fitness Technology" width="100%">
+<img src="./android-portfolio.svg?v=2" alt="Javier Uñate — Senior Software Engineer | Android, Software Architecture, Applied AI" width="100%">
 
 <p align="center">
   <b>Javier Leonardo Uñate Romero</b> · Bogotá, Colombia<br>
