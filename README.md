@@ -7,14 +7,15 @@
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="225"><h2>Since 2016</h2>Java for Android</td>
-<td align="center" valign="top" width="225"><h2>5+ years</h2>Kotlin for Android</td>
-<td align="center" valign="top" width="225"><h2>300+</h2>Apps shipped</td>
-<td align="center" valign="top" width="225"><h2>≈ 8M</h2>Total downloads</td>
+<td align="center" valign="top" width="300"><h2>Since 2016</h2>Android development</td>
+<td align="center" valign="top" width="300"><h2>300+</h2>Apps shipped</td>
+<td align="center" valign="top" width="300"><h2>≈ 8M</h2>Total downloads</td>
 </tr>
 </table>
 
-I’ve been building native Android apps in **Java since 2016** and **Kotlin for over five years**. My work spans fitness, nutrition and personal finance. As an independent developer, I design the user experience, choose the architecture, write and test the code, and maintain each release. The figures above cover my work since 2016, including apps that have since been retired.
+I’ve built native Android apps with **Java since 2016** and have **over five years of experience with Kotlin**.
+
+I design, build and maintain apps for fitness, nutrition and personal finance. I take each product from UX design and architecture through testing, release and ongoing support. My career totals include apps that have since been retired.
 
 ## Selected products
 
