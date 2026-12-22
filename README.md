@@ -7,14 +7,14 @@
 
 <table align="center">
 <tr>
-<td align="center" valign="top" width="225"><h2>2016</h2>First Android app</td>
+<td align="center" valign="top" width="225"><h2>Since 2016</h2>Java for Android</td>
+<td align="center" valign="top" width="225"><h2>5+ years</h2>Kotlin for Android</td>
 <td align="center" valign="top" width="225"><h2>300+</h2>Apps shipped</td>
 <td align="center" valign="top" width="225"><h2>≈ 8M</h2>Total downloads</td>
-<td align="center" valign="top" width="225"><h2>5+ years</h2>Kotlin experience</td>
 </tr>
 </table>
 
-I build Android products for fitness, nutrition and personal finance. As an independent developer, I design the user experience, choose the architecture, write and test the code, and maintain each release. The figures above cover my work since 2016, including apps that have since been retired.
+I’ve been building native Android apps in **Java since 2016** and **Kotlin for over five years**. My work spans fitness, nutrition and personal finance. As an independent developer, I design the user experience, choose the architecture, write and test the code, and maintain each release. The figures above cover my work since 2016, including apps that have since been retired.
 
 ## Selected products
 
@@ -83,7 +83,7 @@ Six Android products across two Google Play accounts. Select a title to open its
 <p>A weekly plan can change when a user has less time or different equipment. The app explains what changed before the workout starts.</p>
 <details><summary><b>Engineering case</b></summary>
 <p><b>How do you make an adapted session understandable?</b></p>
-<p>I made time and equipment explicit inputs to the adjustment flow. The user can review why the session changed and see where it fits in the week. In the Android implementation, repositories handle data access and WorkManager schedules recurring notifications.</p>
+<p>I made time and equipment explicit inputs to the adjustment flow. The user can review why the session changed and see where it fits in the week. In Adaptacy’s Java code, I used repositories to separate data access from the UI and WorkManager to schedule recurring notifications.</p>
 </details>
 </td>
 </tr>
