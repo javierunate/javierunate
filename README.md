@@ -1,207 +1,42 @@
-<p align="center">
-  <img width="2172" height="724" alt="ChatGPT Image 8 sept 2026, 03_05_34 a m" src="https://github.com/user-attachments/assets/3efba677-12c5-4a8c-9a14-7fa6ad10d3c8" />
-  <a href="https://play.google.com/store/apps/dev?id=8259563491158815907&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Play-Developer%20Portfolio-0789C9?style=for-the-badge&logo=googleplay&logoColor=white" />
-  </a>
-  <a href="https://www.gymfitness.app/">
-    <img src="https://img.shields.io/badge/Website-gymfitness.app-00AEEF?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/javierunate">
-    <img src="https://img.shields.io/badge/GitHub-javierunate-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+# Javier Leonardo Uñate Romero
 
----
+**Senior Android Engineer · Kotlin & Java · Founder of Gym Fitness Technology**  
+Bogotá, Colombia · [Google Play portfolio](https://play.google.com/store/apps/dev?id=8259563491158815907) · [Gym Fitness Technology](https://www.gymfitness.app/)
 
-## About me
+I’ve been building native Android apps since 2016, with more than five years working in Kotlin. As an independent developer, I’ve shipped **300+ Android apps** over the course of my career, reaching **approximately 8 million cumulative downloads** across my portfolio.
 
-I'm a mobile developer and product builder focused on **fitness technology, artificial intelligence and scalable software products**.
+I take products from the first sketches through architecture, implementation, testing and release. After launch, I investigate production issues and revisit the flows that users find difficult.
 
-For more than **10 years**, I have designed, developed and maintained mobile products across a portfolio of **100+ apps**, reaching **10M+ cumulative downloads**.
+## Selected products
 
-I founded **Gym Fitness Technology**, where I work across product engineering, Android development, Flutter, AI-assisted experiences, web products, fitness content systems, automation and product growth.
+### [Gym Fitness Workout](https://play.google.com/store/apps/details?id=com.jleoapps.gymtotal) · Training and personalization
 
-> **Current focus:** building software that combines real fitness domain knowledge with adaptive AI.
+With roughly **4 million downloads**, Gym Fitness Workout serves people who already have a routine and those who need help building one. I designed both paths. Users can build a routine from scratch or generate a workout for today or a seven-day plan with AI, based on their goals, equipment and availability. They can then track sets, reps and weights as they train.
 
----
+### Monance · Personal finance
 
-## Mobile
+I built monthly budgets that show how much is left to spend in each category, savings goals with contribution tracking, and reports that compare spending over time. Users can also record transfers between accounts and set reminders for recurring expenses and income.
 
-<div align="center">
+To keep balances consistent, I represent amounts in integer minor units and use a single database transaction to prevent duplicate entries when an operation is retried. Users can enable biometric access and create encrypted backups.
 
-![Java](https://img.shields.io/badge/Java-0B77B5?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-128CC8?style=for-the-badge&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-00AEEF?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0A93C9?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android%20SDK-0B79B7?style=for-the-badge&logo=android&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-118AC6?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Room](https://img.shields.io/badge/Room-0A6FA5?style=for-the-badge&logo=sqlite&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-075985?style=for-the-badge&logo=sqlite&logoColor=white)
-![Material Design](https://img.shields.io/badge/Material%20Design-147FB6?style=for-the-badge&logo=materialdesign&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-119ED1?style=for-the-badge&logo=firebase&logoColor=white)
+### Calorie Calculator Macros · Food recognition
 
-**Java · Kotlin · Flutter · Dart · Android SDK · Android Studio · Room · SQLite · Material Design · Firebase**
+I connected the Android camera to a food recognition workflow using CameraX and Gemini through Firebase AI. Users can start a food entry with a photo instead of searching for each item manually.
 
-</div>
+### RepForge & Adaptacy · Subscriptions
 
----
+I integrated Google Play Billing and purchase verification in both apps. In RepForge, I also built subscription status checks and tests for altered purchase data and invalid signatures.
 
-## What I'm building
+## Engineering practice
 
-| Area | Current focus |
-|---|---|
-| **AI Fitness** | Adaptive training experiences and personalized workout systems |
-| **Mobile** | Native Android with Java/Kotlin and cross-platform development with Flutter |
-| **Web Products** | React-based tools, dashboards and product infrastructure |
-| **Cloud** | Firebase, Firestore, APIs, authentication and scalable app infrastructure |
-| **AI Systems** | LLM integrations, local AI, RAG and intelligent automation |
-| **Developer Tools** | Internal platforms for app operations, content and productivity |
+| Area | Tools and approaches |
+| --- | --- |
+| Android | Kotlin, Java, Kotlin Multiplatform, Jetpack Compose, Material 3 |
+| Architecture | MVVM, repositories, Coroutines, Flow, StateFlow |
+| Data | Room, SQLite, DataStore, Firestore |
+| Security | Android Keystore, BiometricPrompt, AES-GCM, Firebase App Check |
+| Quality and delivery | Manual UX testing, JUnit, Espresso, Crashlytics, Gradle, Google Play Console |
 
----
+## Commercial work
 
-## Published on Google Play
-
-My work includes a long-running portfolio of Android fitness products published under **Gym Fitness & Workout**.
-
-<div align="center">
-
-[![View all apps](https://img.shields.io/badge/VIEW%20ALL%20APPS-GOOGLE%20PLAY-0789C9?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=8259563491158815907&hl=en)
-
-</div>
-
-### Selected apps
-
-| Product | Google Play |
-|---|---|
-| **Gym Fitness Workout: Gym Coach** | [![Google Play](https://img.shields.io/badge/Open-Google%20Play-0789C9?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jleoapps.gymtotal) |
-| **Shoulder & Back Workout** | [![Google Play](https://img.shields.io/badge/Open-Google%20Play-0789C9?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.shoulderworkoutbackworkout.dumbbellbarbellexercice) |
-| **Resistance Band Workout by GFT** | [![Google Play](https://img.shields.io/badge/Open-Google%20Play-0789C9?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.gymfitness.resistancebandworkoutformenathome) |
-
-> The developer portfolio includes additional fitness apps across strength training, mobility, home workouts, body composition, timers and related training categories.
-
----
-
-## AI & Intelligent Systems
-
-I’m increasingly focused on products where AI is part of the **core product experience**, not simply an added feature.
-
-<div align="center">
-
-![OpenAI](https://img.shields.io/badge/OpenAI-0A6FA5?style=for-the-badge&logo=openai&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-0B79B7?style=for-the-badge)
-![Local AI](https://img.shields.io/badge/Local%20AI-0D5F8C?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-118AC6?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-00AEEF?style=for-the-badge)
-
-</div>
-
-### Current AI focus
-
-- **Adaptive AI Personal Trainer** — training that evolves according to goals, history, performance and progression.
-- **AI-assisted fitness experiences** — personalized workout generation and intelligent training recommendations.
-- **Local + cloud LLM integrations** — OpenAI, local models, llama.cpp and hybrid AI workflows.
-- **RAG & intelligent context** — connecting structured fitness knowledge to AI systems.
-- **AI agents & automation** — assisting development, content operations and product workflows.
-
----
-
-## Web, Product Tools & Automation
-
-Alongside mobile development, I build web applications and internal tools for managing products, content and automation.
-
-<div align="center">
-
-![React](https://img.shields.io/badge/React-0B79B7?style=for-the-badge&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-0D6F9F?style=for-the-badge&logo=vite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-119ED1?style=for-the-badge&logo=firebase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0789C9?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-075985?style=for-the-badge&logo=git&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-0A6FA5?style=for-the-badge&logo=ffmpeg&logoColor=white)
-
-</div>
-
-### Web & internal products
-
-- **Gym Fitness Technology Website** — product, brand and fitness ecosystem presence.
-- **PlayStore AI Manager** — tooling for app listings, localization, screenshots and store operations.
-- **Gym Fitness Content Engine** — AI-assisted content production and publishing workflows.
-- **Automation systems** — APIs, webhooks, Firebase, Docker and AI-assisted operational workflows.
-
-<div align="center">
-
-[![Gym Fitness Technology](https://img.shields.io/badge/Visit-Gym%20Fitness%20Technology-00AEEF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.gymfitness.app/)
-
-</div>
-
----
-
-## Selected Product Work
-
-### Gym Fitness Workout
-
-A large-scale fitness product ecosystem focused on workout discovery, guided training, personalization and progress tracking.
-
-**Highlights**
-- **1,000+ exercises**
-- **700+ workout routines**
-- Multi-week training plans
-- Weight, sets, reps and progress tracking
-- Personalized training experiences
-- AI-assisted workout functionality
-- Fitness content across multiple training modalities
-
-[![Google Play](https://img.shields.io/badge/AVAILABLE%20ON-GOOGLE%20PLAY-0789C9?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jleoapps.gymtotal)
-
-### Adaptive AI Personal Trainer
-
-Building a next-generation fitness product centered on an **adaptive AI personal trainer**.
-
-The goal is not simply to generate workouts from prompts, but to build a system that adapts training according to:
-
-`Goals` · `Performance` · `History` · `Progression` · `Preferences`
-
-<div align="center">
-
-![AI](https://img.shields.io/badge/AI-0A6FA5?style=flat-square)
-![Personalization](https://img.shields.io/badge/Personalization-0B79B7?style=flat-square)
-![Adaptive Training](https://img.shields.io/badge/Adaptive%20Training-118AC6?style=flat-square)
-![Fitness Intelligence](https://img.shields.io/badge/Fitness%20Intelligence-00AEEF?style=flat-square)
-
-</div>
-
----
-
-## Engineering Interests
-
-`Android Architecture` · `Adaptive AI` · `Fitness Technology` · `Product Engineering` · `Developer Automation` · `Local AI` · `AI Agents`
-
----
-
-## Gym Fitness Technology
-
-**Building fitness software and digital training experiences since 2016.**
-
-<div align="center">
-
-[![Google Play](https://img.shields.io/badge/Google%20Play-App%20Portfolio-0789C9?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=8259563491158815907&hl=en)
-[![Website](https://img.shields.io/badge/Website-gymfitness.app-00AEEF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.gymfitness.app/)
-
-</div>
-
----
-
-## Contact
-
-- Website: [gymfitness.app](https://www.gymfitness.app/)
-- Google Play: [Gym Fitness & Workout](https://play.google.com/store/apps/dev?id=8259563491158815907&hl=en)
-- GitHub: [@javierunate](https://github.com/javierunate)
-
----
-
-<div align="center">
-
-### Fitness × Software × AI
-
-**Building useful products at the intersection of training, mobile technology, web products and artificial intelligence.**
-
-</div>
+I maintain the source code for my commercial apps in private repositories. The [published apps on Google Play](https://play.google.com/store/apps/dev?id=8259563491158815907) showcase the user experiences I’ve designed and shipped. I’m happy to discuss architecture, product decisions and testing strategies without sharing proprietary code.
