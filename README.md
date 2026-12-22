@@ -1,4 +1,4 @@
-<img src="./android-portfolio.svg?v=3" alt="Javier Leonardo Uñate Romero — Software Developer | Android, Software Architecture, Applied AI" width="100%">
+<img src="./android-portfolio.svg?v=4" alt="Javier Leonardo Uñate Romero — Software Developer | Mobile Apps, Software Architecture, AI Integration" width="100%">
 
 <p align="center">
   <b>Javier Leonardo Uñate Romero</b> · Bogotá, Colombia<br>
