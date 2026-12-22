@@ -1,4 +1,4 @@
-<img src="./android-portfolio.svg?v=2" alt="Javier Uñate — Senior Software Engineer | Android, Software Architecture, Applied AI" width="100%">
+<img src="./android-portfolio.svg?v=3" alt="Javier Leonardo Uñate Romero — Software Developer | Android, Software Architecture, Applied AI" width="100%">
 
 <p align="center">
   <b>Javier Leonardo Uñate Romero</b> · Bogotá, Colombia<br>
