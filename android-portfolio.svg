@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336">
+  <title>Javier Uñate — Senior Android Engineer</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081224"/><stop offset="1" stop-color="#123545"/></linearGradient>
+    <linearGradient id="line" x2=".9" y2="1"><stop stop-color="#95ffb8"/><stop offset="1" stop-color="#44cdfc"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#99ffed" opacity=".18"/></pattern>
+    <clipPath id="edge"><rect width="1200" height="336" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="336" fill="url(#bg)"/>
+    <path fill="url(#dots)" d="M680 0h520v336H680z"/>
+    <g transform="translate(950 169) rotate(-14)" fill="none">
+      <g stroke="#5ef5d7" stroke-opacity=".23"><circle r="224"/><circle r="184"/><circle r="148"/></g>
+      <rect x="-71" y="-127" width="142" height="254" rx="28" fill="#09172c" stroke="url(#line)" stroke-width="5"/>
+      <path d="M-16 -112H16 M-21 110H21" stroke="#77dfeb" stroke-linecap="round" stroke-width="5"/>
+      <circle r="48" stroke="#1d3a51" stroke-width="12"/><circle r="48" stroke="url(#line)" stroke-width="12" stroke-dasharray="235 67" stroke-linecap="round" transform="rotate(-90)"/>
+      <path d="M-196 0H-116L-101 -25L-87 19L-69 0H-26L-15 -14L-2 19L11 -28L21 0H93L112 -24L127 0H193" stroke="url(#line)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="-196" r="7" fill="#95ffb8"/><circle cx="193" r="7" fill="#50d7ff"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="61" y="76" font-size="21" font-weight="bold" letter-spacing="4" fill="#84f7c6">ANDROID  /  KOTLIN  /  JAVA</text>
+      <text x="56" y="165" font-size="82" font-weight="bold" letter-spacing="-3" fill="#f5faff">Javier Uñate</text>
+      <text x="60" y="222" font-size="36" fill="#e3edff">Senior Android Engineer</text>
+      <text x="61" y="279" font-size="25" fill="#a7c1d8">Founder of Gym Fitness Technology</text>
+    </g>
+  </g>
+</svg>
